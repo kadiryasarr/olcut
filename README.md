@@ -2,6 +2,8 @@
 
 **Her net bir ölçüt.**
 
+**Canlı site:** [kadiryasarr.github.io/olcut](https://kadiryasarr.github.io/olcut/)
+
 Ölçüt; TYT–AYT (ve YDT) hazırlığında planlama, konu takibi, deneme analizi ve yapay zekâ destekli koçluk sunan, tarayıcıda çalışan bir YKS çalışma sistemidir.
 
 Kurulum, hesap veya internet bağlantısı gerekmez. Tüm veriler yalnızca kullandığın tarayıcının `localStorage` alanında saklanır.
